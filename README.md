@@ -21,12 +21,29 @@ Este repositório contém o algoritmo numérico em **Python 3** responsável por
 * **Validação Quantitativa:** Confronto automatizado contra 12 pontos de referência de datasheets (Isola 370HR) e literatura técnica (Hayt Jr. & Buck; Sadiku; ITU-R P.527-5), computando o Erro Relativo Percentual ($e_{\text{rel}}$) e a Raiz do Erro Quadrático Médio (RMSE) tanto para o conjunto global ($N = 12$) quanto para os pontos independentes da calibração ($N = 7$).
 * **Exportação Gráfica:** Geração automatizada das 4 figuras do relatório técnico em resolução de **300 dpi**.
 
+## Como Executar em Qualquer Máquina
+
+### 1. Requisitos do Sistema
+* **Python 3.10 ou superior** instalado (com `pip` habilitado no PATH).
+* Acesso à internet apenas na primeira execução para instalação das dependências.
+
+### 2. Clonar o Repositório
+Abra o terminal (Prompt de Comando, PowerShell ou Bash) e execute:
+```bash
+git clone [https://github.com/Homura1999/simulacao_ampere_maxwell.git](https://github.com/Homura1999/simulacao_ampere_maxwell.git)
+cd simulacao_ampere_maxwell
+
+Com o ambiente virtual ativado, instale as bibliotecas necessárias:
+pip install -r requirements.txt
+
+Rode o script principal a partir da pasta raiz do projeto:
+python simulacao_ampere_maxwell.py
 ---
 
 ## Estrutura de Arquivos
 
 ```text
-├── simulacao_p3.py                      # Script principal (cálculo, validação e plotagem)
+├── simulacao_ampere_maxwell.py          # Script principal (cálculo, validação e plotagem)
 ├── README.md                            # Documentação do projeto
 ├── .gitignore                           # Arquivos temporários ignorados pelo Git
 ├── figura1_correntes_temporais.png      # Saída: ondas Ic(t) e Id(t) em f = fc (300 dpi)
